@@ -1,0 +1,6 @@
+# 含 API 密钥与运行时状态，禁止提交
+config.json
+.cache/
+.server.pid
+*.log
+__pycache__/
